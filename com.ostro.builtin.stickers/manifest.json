@@ -1,0 +1,130 @@
+{
+  "product": "editor",
+  "format": "ostroext/v2",
+  "id": "com.ostro.builtin.stickers",
+  "slug": "com.ostro.builtin.stickers",
+  "type": "stickers",
+  "kind": "sticker",
+  "name": "Creator Vector SVG Stickers",
+  "version": "2.0.0",
+  "category": "stickers",
+  "summary": "Resolution-independent vector .svg creator callouts, subscribe badges, and animated reaction stickers.",
+  "author": "Ostro Official",
+  "publisherId": "pub.ostro.official",
+  "publisherTier": "Tier 1 · SVG Stickers",
+  "license": "MIT",
+  "minEditorVersion": "2.0.0",
+  "supportedPlatforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "permissions": [
+    "render:pass",
+    "ui:slot",
+    "timeline:write"
+  ],
+  "keywords": [
+    "ostroclip",
+    "stickers",
+    "sticker"
+  ],
+  "repoUrl": "https://github.com/OstroClip/extensions/tree/main/extensions/stickers/com.ostro.builtin.stickers",
+  "repositoryDirectory": "extensions/stickers/com.ostro.builtin.stickers",
+  "files": [
+    "manifest.json",
+    "README.md",
+    "ostroext.json",
+    "assets/sticker-01.svg"
+  ],
+  "payload": {
+    "format": "ostroext/v2",
+    "id": "com.ostro.builtin.stickers",
+    "slug": "com.ostro.builtin.stickers",
+    "name": "Creator Vector SVG Stickers",
+    "kind": "sticker",
+    "category": "stickers",
+    "version": "2.0.0",
+    "minEditorVersion": "2.0.0",
+    "tier": "Tier 1 · SVG Stickers",
+    "publisher": "Ostro Official",
+    "publisherId": "pub.ostro.official",
+    "description": "Resolution-independent vector .svg creator callouts, subscribe badges, and animated reaction stickers.",
+    "supportedPlatforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "permissions": [
+      "render:pass",
+      "ui:slot",
+      "timeline:write"
+    ],
+    "panel": "stickers",
+    "svgAssets": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"28\" fill=\"#ef4444\"/></svg>"
+    ],
+    "items": [
+      {
+        "id": "stk-svg-1",
+        "panel": "stickers",
+        "name": "YT Subscribe Bell",
+        "category": "Badges",
+        "kind": "effect",
+        "effectKind": "sticker",
+        "durationSec": 2.5,
+        "accent": "#db2777",
+        "badge": "SVG"
+      },
+      {
+        "id": "stk-svg-2",
+        "panel": "stickers",
+        "name": "IG Heart Burst",
+        "category": "Badges",
+        "kind": "effect",
+        "effectKind": "sticker",
+        "durationSec": 2.5,
+        "accent": "#db2777",
+        "badge": "SVG"
+      },
+      {
+        "id": "stk-svg-3",
+        "panel": "stickers",
+        "name": "Trending Fire",
+        "category": "Badges",
+        "kind": "effect",
+        "effectKind": "sticker",
+        "durationSec": 2.5,
+        "accent": "#db2777",
+        "badge": "SVG"
+      },
+      {
+        "id": "stk-svg-4",
+        "panel": "stickers",
+        "name": "4K HDR Badge",
+        "category": "Badges",
+        "kind": "effect",
+        "effectKind": "sticker",
+        "durationSec": 2.5,
+        "accent": "#db2777",
+        "badge": "SVG"
+      },
+      {
+        "id": "stk-svg-5",
+        "panel": "stickers",
+        "name": "Live Rec Dot",
+        "category": "Badges",
+        "kind": "effect",
+        "effectKind": "sticker",
+        "durationSec": 2.5,
+        "accent": "#db2777",
+        "badge": "SVG"
+      }
+    ],
+    "sha256": "289ed6876845d5c7c0acc326d665a62340f2aef52d0b07692f171a069667496f",
+    "signature": "qq7UXB+mZ4W1YZkWBPdyPxBAOuOjrSGpbVjv2j+7CICwEXIO3qkJvijYEpwLPKSN5ANH2buvS/LX2TxmTS0cDQ==",
+    "publicKey": "MCowBQYDK2VwAyEAIvTF8kbviflM+jiKn1GjP2NnOOQ822ZaeSkLcv089ao=",
+    "algorithm": "Ed25519+SHA-256",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  }
+}
